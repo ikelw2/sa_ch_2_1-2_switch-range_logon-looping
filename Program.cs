@@ -8,7 +8,7 @@ using System.Text;
 #region StartupTasks
 // Clearscreen and Welcome message using Spectre.Console
 AnsiConsole.Clear();
-AnsiConsole.Write(new Panel("[gray]Challenge 2: Switch Ranges, Password, Recursion, Stu-Class[/]").BorderColor(Color.MediumVioletRed));
+AnsiConsole.Write(new Panel("[gray]sa_2_ch switch ranges, pw-verify, recursion-vs-for, student-class print[/]").BorderColor(Color.MediumVioletRed));
 #endregion
 
 
@@ -145,10 +145,10 @@ Console.ReadLine();
 
 Console.WriteLine();
 Console.WriteLine("method 3 - PrintTriangleUsingSingleForLoop");
-PrintTriangleUsingSingleForLoop(); // works fine, and almost certainly better memory optimization than nested for loop
+PrintTriangleUsingSingleForLoop(); // WORKS, and almost certainly better memory optimization than nested for loop
 Console.ReadLine();
 //-----------------------------------------------------------
-void PrintTriangleRecursive (int number) // works, but due to recursion, likely not the most efficient memory usage wise, esp in large cases
+void PrintTriangleRecursive (int number) // WORKS, but due to recursion, likely not the most efficient memory usage wise, esp in large cases
 {
     for (int i = number; i > 0; i--)
     {
@@ -161,7 +161,7 @@ void PrintTriangleRecursive (int number) // works, but due to recursion, likely 
     }
 }
 //-----------------------------------------------------------
-void PrintTriangleUsingNestedForLoop (int number) // UNTESTED
+void PrintTriangleUsingNestedForLoop (int number) // DOES NOT WORK PROPERLY
 {
     StringBuilder sb = new();
     int lineWidth = number;
@@ -178,7 +178,7 @@ void PrintTriangleUsingNestedForLoop (int number) // UNTESTED
     Console.WriteLine(sb.ToString());
 }
 //-----------------------------------------------------------
-void PrintTriangleUsingSingleForLoop () // UNTESTED
+void PrintTriangleUsingSingleForLoop () // WORKS
 {
     StringBuilder sb = new();
     char firstChar = texture[0];
